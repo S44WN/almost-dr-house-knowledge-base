@@ -53,13 +53,18 @@ Once uploaded, the vectors can be queried later using LLMs to **analyze, summari
 
 ## 🛠️ Tech Stack
 
-Frontend - Next.js 14 (React, TypeScript) UI - TailwindCSS, ShadCN/UI, Lucide Icons
-Backend - Next.js API Routes (Node runtime)
-Document Processing - LangChain (JS), pdf-parse
-Embeddings - Transformers.js (ONNX runtime)
-Vector Database - Pinecone
-Streaming - HTTP Chunked NDJSON
-Language Model For Feature extraction - mixedbread-ai/mxbai-embed-large-v1 (for RAG queries)
+- Frontend - Next.js 14 (React, TypeScript) UI - TailwindCSS, ShadCN/UI, Lucide Icons
+
+- Backend - Next.js API Routes (Node runtime)
+- Document Processing - LangChain (JS), pdf-parse
+
+- Embeddings - Transformers.js (ONNX runtime)
+
+- Vector Database - Pinecone
+
+- Streaming - HTTP Chunked NDJSON
+
+- Language Model For Feature extraction - mixedbread-ai/mxbai-embed-large-v1 (for RAG queries)
 
 ## Demo image -
 
